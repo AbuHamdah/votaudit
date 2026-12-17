@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use votaudit in research, please cite the software version."
+title: "votaudit: Measurement stability, binary disagreement and pair ordering"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Abuhamdah"
+    given-names: "Mohammad"
+repository-code: "https://github.com/AbuHamdah/votaudit"
+license: MIT
+abstract: >-
+  A Python package for auditing repeated measurements under two control
+  conditions. It estimates crossed variance components and run requirements,
+  allocates binary decision disagreement across factors on a complete grid,
+  and tabulates changes in cross-group pair ordering. A synthetic example and
+  reproducible tests are included.
+keywords:
+  - generalisability theory
+  - measurement reliability
+  - fMRI
+  - variance components
